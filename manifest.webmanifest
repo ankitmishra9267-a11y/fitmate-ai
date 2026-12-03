@@ -1,0 +1,10 @@
+{
+  "name": "FITMATE AI",
+  "short_name": "FITMATE",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d1217",
+  "theme_color": "#0d1217",
+  "description": "A free, teen-friendly fitness journal and routine planner.",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
